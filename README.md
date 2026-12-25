@@ -1,5 +1,6 @@
 # Diabetes Classification — Leakage-Aware ML Benchmark
 
+[![Unit tests](https://github.com/fedia-ahmad/diabetes-classification-ml/actions/workflows/tests.yml/badge.svg)](https://github.com/fedia-ahmad/diabetes-classification-ml/actions/workflows/tests.yml)
 A reproducible educational machine learning project based on my earlier university ML coursework. It compares seven supervised algorithms on structured data to predict a binary dataset outcome, with a dummy baseline, stratified cross-validation, fit-safe preprocessing, held-out evaluation, and model inspection.
 
 > **Research and education only.** This project is not clinically validated and must not be used for diagnosis, screening, treatment, or individual health decisions.
