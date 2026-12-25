@@ -6,6 +6,13 @@ A reproducible educational machine learning project based on my earlier universi
 
 > **Research and education only.** This project is not clinically validated and must not be used for diagnosis, screening, treatment, or individual health decisions.
 
+## Interactive Dashboard
+
+Built with Streamlit to explore model comparisons,
+evaluation metrics, and feature importance.
+
+![Streamlit Dashboard](results/dashboard.png)
+
 ![Cross-validation model comparison](results/cv_comparison.png)
 
 ## Objective
