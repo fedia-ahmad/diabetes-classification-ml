@@ -1,0 +1,56 @@
+{
+  "dataset_sha256": "698c203a14aa31941d2251175330c9199f3ccdb31597abbba2a3e35416257a72",
+  "rows": 768,
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "class_counts": {
+    "0": 500,
+    "1": 268
+  },
+  "missing_nan_counts": {
+    "Pregnancies": 0,
+    "Glucose": 0,
+    "BloodPressure": 0,
+    "SkinThickness": 0,
+    "Insulin": 0,
+    "BMI": 0,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 0
+  },
+  "zero_as_missing_counts": {
+    "Glucose": 5,
+    "BloodPressure": 35,
+    "SkinThickness": 227,
+    "Insulin": 374,
+    "BMI": 11
+  },
+  "train_rows": 614,
+  "test_rows": 154,
+  "train_class_counts": {
+    "0": 400,
+    "1": 214
+  },
+  "test_class_counts": {
+    "0": 100,
+    "1": 54
+  },
+  "exact_feature_duplicates": 0,
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "roc_auc",
+  "runtime": {
+    "python": "3.12.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}
